@@ -123,7 +123,7 @@
     "fflate": "^0.8.3",
     "github-slugger": "^2.0.0",
     "image-size": "^2.3.0",
-    "js-yaml": "^5.5.0",
+    "js-yaml": "^5.6.0",
     "mdast-util-from-markdown": "^2.1.0",
     "mdast-util-mdx-jsx": "^3.2.2",
     "mdast-util-to-string": "^4.0.0",
