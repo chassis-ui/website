@@ -36,10 +36,13 @@
 
   // The title of a section: the text style `section-title-lg` of the design, the heading face
   // at prose/5xlarge, and `section-title-sm` (prose/2xlarge on the h3 line height) on phones.
+  // The steps of `prose` reference those of `ui`, and Chassis CSS 0.16 writes the custom
+  // properties of the prose scale only with `$enable-prose-scale`, so the sizes here read the
+  // `ui` ones.
   .cxd-section-title {
     margin: 0;
     font-family: var(--cx-font-family-heading);
-    @include font-size(var(--cx-font-size-prose-5xl));
+    @include font-size(var(--cx-font-size-ui-5xl));
     font-weight: var(--cx-font-weight-heading);
     @include line-height(1.25em);
 
@@ -53,13 +56,13 @@
   // classes of Chassis CSS take no breakpoint, so the two sizes are set here.
   .cxd-section-lead {
     font-family: var(--cx-font-family-prose);
-    @include font-size(var(--cx-font-size-prose-lg));
+    @include font-size(var(--cx-font-size-ui-lg));
     font-weight: var(--cx-font-weight-prose-elegant);
-    @include line-height(var(--cx-line-height-prose-lg));
+    @include line-height(var(--cx-line-height-ui-lg));
 
     @include media-breakpoint-up(md) {
-      @include font-size(var(--cx-font-size-prose-xl));
-      @include line-height(var(--cx-line-height-prose-xl));
+      @include font-size(var(--cx-font-size-ui-xl));
+      @include line-height(var(--cx-line-height-ui-xl));
     }
   }
 
