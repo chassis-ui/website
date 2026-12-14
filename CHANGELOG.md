@@ -8,7 +8,7 @@ The package `@chassis-ui/docs` has its own changelog, [packages/docs/CHANGELOG.m
 
 ### Changed
 
-- The site is built with `@chassis-ui/css` 0.16.0, `@chassis-ui/website-tokens` 0.5.0, `@chassis-ui/website-icons` 0.2.0 and Astro 7.4.14, where they were 0.15.0, 0.4.0, 0.1.0 and 7.4.7, and with the other updates of the Dependabot pull requests 49 and 54 to 57. The pages are the same but for the version in their `generator` tag and the file names of the scripts and styles. `/static/icons/` also serves the TTF font of the icons.
+- The site is built with `@chassis-ui/css` 0.16.0, `@chassis-ui/website-tokens` 0.5.0, `@chassis-ui/website-icons` 0.2.0 and Astro 7.5.0, where they were 0.15.0, 0.4.0, 0.1.0 and 7.4.7, and with the other updates of the Dependabot pull requests 49 and 54 to 59. The pages are the same but for the version in their `generator` tag and the file names of the scripts and styles. `/static/icons/` also serves the TTF font of the icons.
 
 ### Fixed
 
