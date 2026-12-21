@@ -138,15 +138,15 @@
     "@chassis-ui/css": "^0.16.0",
     "@pagefind/component-ui": "^1.6.0",
     "@shikijs/transformers": "^4.6.1",
-    "astro": "^7.5.0",
+    "astro": "^7.5.2",
     "autoprefixer": "^10.7.1",
-    "html-validate": "^11.28.0",
-    "postcss": "^8.5.34",
+    "html-validate": "^11.29.0",
+    "postcss": "^8.5.35",
     "postcss-prefix-custom-properties": "^0.1.0",
     "rehype-autolink-headings": "^7.1.0",
     "remark-mdx": "^3.1.1",
     "sass": "^1.109.0",
     "vfile": "^6.0.3",
-    "vnu-jar": "^26.12.9"
+    "vnu-jar": "^26.12.17"
   }
 }
